@@ -1,0 +1,4 @@
+path,actual_label,predicted_label,correct,original_confidence,agreement,mean_confidence,confidence_std,entropy,reliability_score,softmax_accepted,pre_accepted
+data/ecg/raw/gwbz3fsgp8-2/ECG Images of Patient that have abnormal heartbeat (233x12=2796)/HB(99).jpg,abnormal_heartbeat,normal,False,0.9597251415252686,1.0,0.851588785648346,0.1238013282418251,0.40902767141256197,0.8556969855038454,True,True
+data/ecg/raw/gwbz3fsgp8-2/ECG Images of Myocardial Infarction Patients (240x12=2880)/MI(115).jpg,myocardial_infarction,normal,False,0.9725209474563599,1.0,0.9386993646621704,0.06726157665252686,0.1959587952152555,0.9295999880501495,True,True
+data/ecg/raw/gwbz3fsgp8-2/ECG Images of Patient that have History of MI (172x12=2064)/PMI(153).jpg,history_of_mi,abnormal_heartbeat,False,0.9860649108886719,0.875,0.9080479145050049,0.20178085565567017,0.24235152374429395,0.8649960891987426,True,True

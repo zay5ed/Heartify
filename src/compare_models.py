@@ -64,9 +64,10 @@ def main():
     # ==================================================
 
     model_files = {
-        "Logistic Regression": "logistic_model.joblib",
-        "Random Forest": "random_forest_model.joblib"
-    }
+    "Logistic Regression": "logistic_model.joblib",
+    "Random Forest": "random_forest_model.joblib",
+    "XGBoost": "xgboost_model.joblib"
+}
 
     models = {}
 
@@ -266,7 +267,7 @@ def main():
         kind="bar",
         figsize=(11, 6),
         width=0.75,
-        color=["steelblue", "seagreen"]
+        color=["steelblue", "seagreen", "darkorange"]
     )
 
     ax.set_title(

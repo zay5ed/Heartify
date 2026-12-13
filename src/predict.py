@@ -62,8 +62,9 @@ def main():
     }
 
     models = {
-        "Logistic Regression": "logistic",
-        "Random Forest": "random_forest"
+    "Logistic Regression": "logistic",
+    "Random Forest": "random_forest",
+    "XGBoost": "xgboost"
     }
 
     results = []
@@ -93,10 +94,14 @@ def main():
 
     print(results_df.to_string(index=False))
 
-    if results[0]["Class"] == results[1]["Class"]:
-        print("\nBoth models agree on the predicted class.")
+    predicted_classes = {
+        result["Class"] for result in results
+}
+
+    if len(predicted_classes) == 1:
+        print("\nAll models agree on the predicted class.")
     else:
-        print("\nThe models disagree on the predicted class.")
+            print("\nThe models disagree on the predicted class.")
 
     print("\nAcademic prototype - not a medical diagnosis.")
     print("=" * 65)

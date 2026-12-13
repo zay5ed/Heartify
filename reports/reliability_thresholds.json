@@ -1,0 +1,7 @@
+{
+    "selected_using": "validation",
+    "minimum_validation_coverage": 0.8,
+    "softmax_threshold": 0.5871968865394592,
+    "pre_threshold": 0.7253056243590136,
+    "score_version": "equal_weight_v1"
+}
